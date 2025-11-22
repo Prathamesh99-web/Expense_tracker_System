@@ -4,6 +4,7 @@ const UserModel = require("../Models/User");
 
 
 const signup = async (req, res) => {
+    //use try catch to handle exceptions
     try {
         const { name, email, password } = req.body;
         const user = await UserModel.findOne({ email });
