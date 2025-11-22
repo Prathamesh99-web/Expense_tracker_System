@@ -70,3 +70,50 @@ button{
   cursor: pointer;
   margin: 10px 0;
 }
+.user-section{
+  display: flex;
+  justify-content: space-between;
+}
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+}
+
+.delete-button {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 4px 7px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.expense-list {
+  font-family: Arial, sans-serif;
+}
+.amounts-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Arial, sans-serif;
+    margin: 20px 0;
+  font-size: 18px;
+}
+
+.delete-button:hover {
+  background-color: #c0392b;
+}
+.income-amount{
+  color: green;
+  font-weight: bold;
+}
+.expense-amount{
+  color: rgb(217, 21, 21);
+  font-weight: bold;
+}
+.expense-description {
+ font-weight: bold;
+}
